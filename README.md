@@ -177,24 +177,6 @@ ChatGPT 로그인이 들어간 버전부터 확장 ID가 하나로 고정됩니�
 4. "전체 확인 시작"을 누르고 끝날 때까지 기다림 (1분 안팎)
 5. "귀로 확인"에 답하고 "결과 복사"를 눌러 개발 담당자에게 전달
 
-## 문서와 페이지
-
-테스트 서버 `https://ssu.jaymong.me`에서 아래 페이지를 열 수 있습니다([운영 가이드](docs/EVAL-WEB-SERVICE.md)).
-
-| 페이지 | 내용 |
-|---|---|
-| `/guide/` | 설치 가이드: 확장 설치, API 키·ChatGPT 계정 연결, 기본 키 |
-| `/mall/` | 상품 고르기부터 주문까지 온글로 해 보는 시험용 쇼핑몰(온글몰) |
-
-| 문서 | 내용 |
-|---|---|
-| [PROPOSAL.md](docs/PROPOSAL.md) | 프로젝트 구성안: 범위, 기능 상세, 구조, 평가 계획, 진행 단계 |
-| [EVALUATION-PLAN.md](docs/EVALUATION-PLAN.md) | 평가 잣대·정답지 계획과 측정 결과 |
-| [BRAILLE-DEVICES.md](docs/BRAILLE-DEVICES.md) | 실제 점자 디스플레이를 기기 종류별로 연결하는 설계 |
-| [CHATGPT-LOGIN.md](docs/CHATGPT-LOGIN.md) | ChatGPT 계정 연결 프로그램 설치·사용 |
-| [TEST-PAGE.md](docs/TEST-PAGE.md) | 시험용 쇼핑몰을 다른 PC에서 띄우기 |
-| [EVAL-WEB-SERVICE.md](docs/EVAL-WEB-SERVICE.md) | 평가용 웹 서비스를 systemd로 운영하기 |
-
 ## 개발
 
 ```bash
