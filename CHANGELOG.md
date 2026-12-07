@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Changed
+- `.gitignore`에 저장소 최상위의 Word 파일(`*.docx`)과 텍스트 파일(`*.txt`, 면담 녹취 등 개인 작업본)을 무시하는 규칙 추가
 - `.gitignore`에 PowerPoint 파일(`*.pptx`, 발표·보고서 개인 작업본)을 무시하는 규칙 추가
 
 ## [26.4.0] - 2026-11-18
