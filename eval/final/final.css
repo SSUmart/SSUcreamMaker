@@ -206,3 +206,12 @@ footer { position: absolute; left: 58px; right: 58px; bottom: 26px; display: fle
   .nav { display: none; }
   @page { size: 1280px 800px; margin: 0; }
 }
+/* 10. 눈 감고 결제까지 */
+.speed { display: grid; grid-template-columns: 1fr 166px 1fr; height: 307px; }
+.sp { padding: 30px 38px; }
+.sp-v { font-size: 28px; font-weight: 700; }
+.sp-n { font-size: 107px; font-weight: 700; line-height: 1.35; }
+.sp-s { font-size: 21px; }
+.sp-arrow { display: grid; place-items: center; font-size: 67px; }
+.why { display: flex; align-items: center; gap: 22px; margin-top: 43px; }
+.why-l { font-size: 23px; }
