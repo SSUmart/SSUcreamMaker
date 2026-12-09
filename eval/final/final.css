@@ -206,12 +206,28 @@ footer { position: absolute; left: 58px; right: 58px; bottom: 26px; display: fle
   .nav { display: none; }
   @page { size: 1280px 800px; margin: 0; }
 }
-/* 10. 눈 감고 결제까지 */
-.speed { display: grid; grid-template-columns: 1fr 166px 1fr; height: 307px; }
-.sp { padding: 30px 38px; }
-.sp-v { font-size: 28px; font-weight: 700; }
-.sp-n { font-size: 107px; font-weight: 700; line-height: 1.35; }
-.sp-s { font-size: 21px; }
-.sp-arrow { display: grid; place-items: center; font-size: 67px; }
-.why { display: flex; align-items: center; gap: 22px; margin-top: 43px; }
-.why-l { font-size: 23px; }
+/* 3. 통계 + WebAIM */
+.minis { display: grid; gap: 19px; }
+.mini { position: relative; height: 245px; padding: 18px 34px; }
+.mini-top { display: grid; grid-template-columns: 264px 1fr; align-items: center; height: 96px; }
+.mini-n { font-size: 72px; font-weight: 700; color: var(--orange); } .mini-n small { font-size: 32px; }
+.mini-l { font-size: 25px; font-weight: 700; }
+.mini .chips { margin-top: 14px; gap: 12px; } .mini .chip { font-size: 18px; padding: 7px 18px; }
+.mini .src, .webaim .src { position: absolute; left: 34px; right: 34px; bottom: 18px; font-size: 13px; color: var(--muted); }
+.webaim { position: relative; height: 509px; padding: 24px 38px; }
+.wa-t { font-size: 32px; font-weight: 700; }
+.wa-s { font-size: 20px; margin-top: 6px; }
+.dns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 26px; }
+.dn { text-align: center; }
+.dn-c { position: relative; width: 220px; height: 220px; margin: 0 auto; }
+.dn-c svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.dn-c circle { fill: none; stroke-width: 4.6; }
+.dn-bg { stroke: var(--line); } .dn-v { stroke: var(--orange); }
+.dn-n { position: absolute; inset: 0; display: grid; place-items: center; font-size: 36px; font-weight: 700; color: var(--orange); }
+.dn figcaption { margin-top: 16px; font-size: 22px; font-weight: 700; }
+
+/* 10. 눈 감고 결제까지 (9쪽과 같은 틀) */
+.fixes.speed li.why { grid-template-columns: 1fr; height: 237px; align-content: center; gap: 22px; }
+.sp-v { font-size: 28px; }
+.sp-t { font-size: 52px; }
+.why-l { font-size: 24px; }
