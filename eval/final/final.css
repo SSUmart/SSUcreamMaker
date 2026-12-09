@@ -231,3 +231,16 @@ footer { position: absolute; left: 58px; right: 58px; bottom: 26px; display: fle
 .sp-v { font-size: 28px; }
 .sp-t { font-size: 52px; }
 .why-l { font-size: 24px; }
+
+/* 11. 참여자 프로필 */
+.persona.pf { height: 422px; padding: 26px 34px; }
+.pf .ph { gap: 24px; margin-bottom: 16px; }
+.pf .ph img { width: 96px; height: 96px; }
+.pf .cnt { font-size: 40px; line-height: 1.2; }
+.pfl { list-style: none; }
+.pfl li { display: grid; grid-template-columns: 136px 1fr; align-items: center; height: 63px; border-top: 1px solid var(--line); font-size: 23px; font-weight: 700; }
+.pfl li span { font-size: 18px; color: var(--muted); }
+.pocinfo.slim { height: 72px; padding: 0 34px; align-items: center; font-size: 21px; grid-template-columns: 365px 326px 1fr; }
+.pocinfo.slim > div { display: flex; align-items: center; gap: 14px; }
+.pocinfo.slim .peach { margin: 0; font-size: 18px; white-space: nowrap; }
+.pocinfo.slim .i { font-size: 24px; }
