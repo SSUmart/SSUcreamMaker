@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Removed
+- 평가 설문 서비스(`eval/survey/`, 테스트 서버의 `/survey/` 관리자·응답·결과 페이지)와 실행 명령(`npm run survey`, `npm run e2e:survey`) 삭제. 테스트 서버 설정에서 설문 비밀번호·주소 항목도 뺌 (서버의 `/etc/ongeul-eval-web.env`에 남은 `SURVEY_*` 값은 무시됨)
+- 테스트 서버의 공유 페이지(`/info/`)와 발표 자료 페이지(`/present/`, `/final/`) 삭제. 테스트 서버에는 온글몰(`/mall/`)과 설치 가이드(`/guide/`)만 남김
+
 ### Changed
 - `.gitignore`에 저장소 최상위의 Word 파일(`*.docx`)과 텍스트 파일(`*.txt`, 면담 녹취 등 개인 작업본)을 무시하는 규칙 추가
 - `.gitignore`에 PowerPoint 파일(`*.pptx`, 발표·보고서 개인 작업본)을 무시하는 규칙 추가
